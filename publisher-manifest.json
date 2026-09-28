@@ -1,0 +1,123 @@
+{
+  "version": 2,
+  "template_version": "7ffa5ebee0a6d05c86c7",
+  "page_size": 20,
+  "site_id": "dda502abeedbee6520bee70b",
+  "owner": "dsqtbfarhge",
+  "repo": "page-08e1d03cf7af1e99901dadd3",
+  "title": "44F网络",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "08e1d03cf7af1e99901dadd3",
+      "a": "44F网络",
+      "b": "",
+      "entity": "44F网络",
+      "brand": "44F网络",
+      "separator": "",
+      "path": "index.html",
+      "hash": "cf7377ddfac7ce1dea3b685725d2c96d927ee929bc00d4c1d663dad31ab9a0f3",
+      "content": {
+        "keyword1": "44F网络",
+        "keyword2": "",
+        "primary_entity": "44F网络",
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": [],
+        "_offline": false,
+        "content": {
+          "AI_HERO_INTRO": "44F网络提供机场订阅与多端客户端选择说明，帮助你按设备完成 VPN 梯子与网络加速配置。本页含官方下载入口、使用步骤、套餐对照与常见问题。",
+          "AI_DESCRIPTION": "44F网络提供机场订阅与多端客户端选择说明，帮助你按设备完成 VPN 梯子与网络加速配置。本页含官方下载入口、使用步骤、套餐对照与常见问题。"
+        },
+        "_brand_page": {
+          "version": 1,
+          "body": "<style>\n*{box-sizing:border-box}\nhtml,body{margin:0;padding:0;overflow-x:hidden}\nbody{font-family:\"PingFang SC\",\"Hiragino Sans GB\",\"Microsoft YaHei\",sans-serif;background:#FBF6F1;color:#2A221F;font-size:16px;line-height:1.75}\na{color:#C4513C;text-decoration:none}\na:hover{text-decoration:underline}\nimg,svg{display:none}\nheader{background:#FFF9F5;border-bottom:1px solid #EDD9D0;position:sticky;top:0;z-index:5}\n.wrap{width:min(1120px,calc(100% - 32px));margin:0 auto}\n.nav{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;padding:14px 0}\n.brand-mark{font-weight:700;letter-spacing:.04em;color:#C4513C}\nnav{display:flex;flex-wrap:wrap;gap:10px 16px}\nnav a{color:#5C4B45;font-size:14px}\nmain{display:block}\n.hero{display:flex;flex-wrap:wrap;align-items:stretch;gap:28px;padding:40px 0 28px}\n.hero-copy{flex:1 1 320px}\n.hero-panel{flex:1 1 280px;background:#E06C54;color:#FFF9F5;padding:28px 24px;border-radius:18px}\n.eyebrow{margin:0 0 8px;color:#C4513C;font-size:13px;letter-spacing:.16em;text-transform:uppercase}\nh1{margin:0 0 14px;font-size:clamp(32px,6vw,48px);line-height:1.2}\n.lead{margin:0 0 16px;color:#5C4B45;font-size:18px}\n.hero-panel h2{margin:0 0 10px;font-size:22px;color:#FFF9F5}\n.hero-panel p{margin:0 0 12px}\n.hero-panel ol{margin:0;padding-left:18px}\n.block{padding:28px 0}\n.split{display:flex;flex-wrap:wrap;gap:24px;align-items:flex-start}\n.split > *{flex:1 1 300px}\n.split.reverse{flex-direction:row-reverse}\n.panel{background:#FFFFFF;border:1px solid #EDD9D0;border-radius:16px;padding:22px}\n.tint{background:#F7EDE6}\nh2{margin:0 0 12px;font-size:clamp(22px,4vw,30px);line-height:1.3}\nh3{margin:12px 0 8px;font-size:18px}\np{margin:0 0 12px}\nul,ol{margin:0 0 12px;padding-left:20px}\n.scene{margin-bottom:16px}\n.step-index{display:inline-block;min-width:28px;height:28px;line-height:28px;text-align:center;border-radius:50%;background:#E06C54;color:#fff;font-size:13px;margin-right:8px}\n.clients-stage{background:#FFF4EE;border:1px solid #EDD9D0;border-radius:18px;padding:22px}\n#plans .panel,#clients .panel{background:transparent;border:0;padding:0}\ndetails{background:#FFFFFF;border:1px solid #EDD9D0;border-radius:12px;padding:12px 16px;margin:0 0 10px}\nsummary{cursor:pointer;font-weight:600;color:#2A221F}\ndetails p{margin:10px 0 0;color:#5C4B45}\nfooter{border-top:1px solid #EDD9D0;padding:24px 0 40px;color:#6B5B55;font-size:14px}\n@media (max-width:760px){\n.split.reverse{flex-direction:column}\n.hero{padding-top:24px}\nbody{font-size:16px}\n}\n</style>\n<header>\n<div class=\"wrap nav\">\n<span class=\"brand-mark\">44F网络</span>\n<nav>\n<a href=\"#intro\">简介</a>\n<a href=\"#clients\">客户端</a>\n<a href=\"#scenes\">场景</a>\n<a href=\"#guide\">说明</a>\n<a href=\"#plans\">套餐</a>\n<a href=\"#faq\">问答</a>\n</nav>\n</div>\n</header>\n<main>\n<section class=\"wrap hero\" id=\"top\">\n<div class=\"hero-copy\">\n<p class=\"eyebrow\">官网 · 机场订阅 · 客户端</p>\n<h1>44F网络</h1>\n<p class=\"lead\">44F网络是面向跨境访问与日常网络加速需求的机场订阅站点。本页把客户端选择放在流程最前面，再配合套餐入口与操作说明，让你按设备完成导入与连接。</p>\n<p>没有编造的测速榜或节点清单。流量额度、同时在线设备与线路能力以套餐模块为准；安装入口以客户端模块为准。</p>\n<p><a href=\"#clients\">先看客户端选择</a> · <a href=\"#plans\">查看套餐</a> · <a href=\"#guide\">阅读步骤</a></p>\n</div>\n<div class=\"hero-panel\">\n<h2>客户端怎么选</h2>\n<p>先确认系统，再选协议兼容的客户端，最后才粘贴订阅。顺序反了，最容易连不上。</p>\n<ol>\n<li>Windows / macOS 优先图形客户端</li>\n<li>Android / iOS 选系统允许的隧道应用</li>\n<li>路由器或 NAS 使用订阅转换后再导入</li>\n</ol>\n</div>\n</section>\n<section class=\"wrap block\" id=\"intro\">\n<div class=\"split\">\n<div>\n<h2>认识 44F网络</h2>\n<p>44F网络提供可按月或按年开通的机场订阅，用于 VPN 梯子与网络加速。你得到的是一份可导入主流客户端的订阅，而不是需要单独记忆的零散节点名单。</p>\n<p>适合把工作邮箱、资料库、协作文档和常规网页放在同一套配置里处理的人。页面同时承担官网说明与官方下载指引的入口角色：套餐价格由统一模块展示，客户端列表由统一模块注入，避免口头传播过期链接。</p>\n</div>\n<div class=\"panel tint\">\n<h3>本页能帮你确认的事</h3>\n<ul>\n<li>服务定位：机场订阅 + 多端客户端</li>\n<li>阅读顺序：客户端 → 场景 → 步骤 → 套餐</li>\n<li>决策依据：设备数量与流量需求，而不是口头传闻</li>\n<li>安全习惯：只使用本页给出的客户端入口</li>\n</ul>\n</div>\n</div>\n</section>\n<section class=\"wrap block\" id=\"clients\">\n<h2>客户端选择（优先阅读）</h2>\n<p>44F网络不绑定单一软件名称。同一份订阅可以在不同客户端中使用，差异主要在界面、规则能力和系统权限。请先在下表确认你的设备，再下载对应客户端；不要从论坛附件或来路不明的网盘获取安装包。</p>\n<div class=\"split reverse\">\n<div class=\"panel\">\n<h3>选择原则</h3>\n<ul>\n<li>系统版本是否仍在维护，过旧系统优先考虑轻量客户端。</li>\n<li>是否需要分流：仅浏览器走代理，还是整机隧道。</li>\n<li>是否允许多设备：以套餐中的在线台数为上限。</li>\n<li>导入方式：订阅链接、二维码或配置文件，三者选你客户端支持的一种即可。</li>\n</ul>\n</div>\n<div>\n<h3>导入前检查</h3>\n<p>复制订阅后先确认没有多余空格，再在客户端中选择「订阅 / 配置 / 更新」一类入口。若客户端提示协议不支持，换同一系统下的另一款，而不是反复开关飞行模式。</p>\n<p>企业或共用电脑建议单独配置文件，避免把订阅明文写进聊天记录。</p>\n</div>\n</div>\n<div class=\"clients-stage\">\n{{CLIENTS_HTML}}\n</div>\n</section>\n<section class=\"wrap block\" id=\"scenes\">\n<h2>使用场景</h2>\n<div class=\"split scene\">\n<div>\n<h3>跨境办公与云文档</h3>\n<p>需要稳定打开海外协作台、代码托管或网盘时，把系统代理或增强模式打开即可。不必为每一个网站单独改 hosts。</p>\n</div>\n<div class=\"panel\">\n<p>建议先在电脑完成订阅导入，手机再扫同一订阅。会议前留出一次「更新订阅」的时间，避免开会中途证书过期。</p>\n</div>\n</div>\n<div class=\"split reverse scene\">\n<div>\n<h3>资料检索与公开课</h3>\n<p>学术站点、公开课平台和原文文档常常分布在不同网络环境。用规则分流可以只让相关域名走加速，本地银行与政务站点继续直连。</p>\n</div>\n<div class=\"panel tint\">\n<p>若某站点只是图片偏慢，优先检查是否全局模式误伤了国内 CDN，而不是立刻更换套餐。</p>\n</div>\n</div>\n<div class=\"split scene\">\n<div>\n<h3>影音与内容平台</h3>\n<p>流媒体是否可播取决于套餐说明中的解锁范围。基础线路与专线能力不同，请以套餐模块文字为准，本页不额外承诺某个平台的播放结果。</p>\n</div>\n<div class=\"panel\">\n<p>电视盒或投屏设备占用独立在线名额。家庭共用时先核对设备上限。</p>\n</div>\n</div>\n<div class=\"split reverse scene\">\n<div>\n<h3>游戏与实时语音</h3>\n<p>对延迟敏感的应用，优先选择带游戏加速说明的套餐档位。客户端里把游戏进程加入隧道，聊天软件按需要决定是否分流。</p>\n</div>\n<div class=\"panel tint\">\n<p>无线网络波动会被误当成线路问题。对比前先用同一终端在有线或稳定 Wi-Fi 下测试。</p>\n</div>\n</div>\n<div class=\"split scene\">\n<div>\n<h3>出行与多设备切换</h3>\n<p>笔记本、手机、平板轮换使用时，把订阅放在密码管理器而非截图相册。到达新网络后先更新订阅再连接。</p>\n</div>\n<div class=\"panel\">\n<p>公共 Wi-Fi 下建议开启客户端自带的流量加密，并避免在浏览器里长期挂着订阅管理页。</p>\n</div>\n</div>\n</section>\n<section class=\"wrap block\" id=\"guide\">\n<h2>操作说明</h2>\n<div class=\"split\">\n<div class=\"panel\">\n<h3><span class=\"step-index\">1</span>选定套餐</h3>\n<p>按每月流量和同时在线设备选择。个人日常浏览通常不需要最高档；多成员共用或长期挂机再考虑更高额度。</p>\n</div>\n<div class=\"panel tint\">\n<h3><span class=\"step-index\">2</span>获取订阅</h3>\n<p>支付完成后在账户中复制订阅链接。不要把链接发到群文件。年付与月付只影响结算周期，导入方法相同。</p>\n</div>\n</div>\n<div class=\"split reverse\">\n<div class=\"panel\">\n<h3><span class=\"step-index\">3</span>安装客户端</h3>\n<p>回到本页客户端区域，按操作系统打开对应入口。安装后授予 VPN 或网络扩展权限，这是系统要求，不是额外插件。</p>\n</div>\n<div class=\"panel tint\">\n<h3><span class=\"step-index\">4</span>导入并连接</h3>\n<p>粘贴订阅，执行更新，选择一条节点或让客户端自动选择，然后开启连接。浏览器能打开此前无法访问的站点即表示通路已建立。</p>\n</div>\n</div>\n<div class=\"panel\">\n<h3><span class=\"step-index\">5</span>日常维护</h3>\n<p>客户端提示订阅过期或节点为空时，先更新订阅，再核对套餐是否仍在有效期。更换设备前在旧设备断开连接，以免占用在线名额。规则文件只从你使用的客户端生态获取，避免混用来路不明的规则集。</p>\n</div>\n</section>\n<section class=\"wrap block\" id=\"plans\">\n<h2>套餐方案</h2>\n<p>以下价格与权益由系统固定注入，正文不重复改写数字。对比时抓住三件事：月流量、设备台数、是否需要流媒体或游戏向线路。</p>\n{{PLANS_HTML}}\n</section>\n<section class=\"wrap block\" id=\"faq\">\n<h2>常见问题</h2>\n<details>\n<summary>44F网络是什么？和普通加速器有何不同？</summary>\n<p>44F网络是提供机场订阅的网络加速服务官网页面。你购买的是可在多款客户端中导入的订阅，而不是单一品牌的封闭 App 账号。具体线路形态以套餐描述为准。</p>\n</details>\n<details>\n<summary>为什么强调先选客户端再看套餐？</summary>\n<p>套餐决定流量和设备数，客户端决定你能不能顺利把订阅用起来。系统不支持的客户端装再久也连不上。所以本页把客户端选择放在中部最显眼的位置，并与官方下载入口放在一起。</p>\n</details>\n<details>\n<summary>没有网络基础可以完成配置吗？</summary>\n<p>可以。按「选套餐 → 复制订阅 → 在本页打开对应客户端 → 导入 → 允许系统 VPN 权限 → 连接」即可。卡住时优先检查权限和订阅是否完整复制，而不是反复重装系统。</p>\n</details>\n<details>\n<summary>电脑和手机能同时在线吗？</summary>\n<p>可以，但受套餐设备上限约束。基础档与团队档的台数不同，请直接阅读套餐模块中的设备说明，不要假设无限设备。</p>\n</details>\n<details>\n<summary>本站的客户端下载是否就是官方下载？</summary>\n<p>本页客户端区域由站点统一维护，作为 44F网络官方网站上的下载指引。请只使用该区域给出的入口。任何要求你先装「破解版」或关闭系统安全检查的第三方包都不要执行。</p>\n</details>\n<details>\n<summary>连接成功但部分网站仍打不开？</summary>\n<p>先切换分流模式：全局与规则模式表现不同。再更新订阅。若只有某一类流媒体失败，对照套餐是否包含相应解锁说明。本页不罗列未经验证的平台名单。</p>\n</details>\n<details>\n<summary>订阅链接不慎泄露怎么办？</summary>\n<p>立即停止转发，在账户中重置或重新生成订阅，并在各客户端里更新。旧链接应视为失效。不要把新链接再次发到公开群组。</p>\n</details>\n</section>\n</main>\n<footer>\n<div class=\"wrap\">\n<p>44F网络官网 · 机场订阅与客户端下载说明。页面仅提供站内锚点导航，套餐与客户端列表由系统注入。</p>\n<p><a href=\"#top\">返回顶部</a> · <a href=\"#clients\">客户端</a> · <a href=\"#plans\">套餐</a> · <a href=\"#faq\">问答</a></p>\n</div>\n</footer>",
+          "hash": "0f352bad6814f7e3e86fe934c350b72e3dd40faf1a1e175f6a4205522f7ba6f7",
+          "seo": {
+            "title": "44F网络官网 - 机场订阅、VPN 梯子与客户端下载",
+            "keywords": "44F网络,44F网络官网,44F网络官方网站,44F网络下载,机场订阅,VPN,梯子,网络加速,加速器,客户端下载",
+            "description": "44F网络提供机场订阅与多端客户端选择说明，帮助你按设备完成 VPN 梯子与网络加速配置。本页含官方下载入口、使用步骤、套餐对照与常见问题。"
+          },
+          "provider": "grok"
+        }
+      }
+    }
+  ],
+  "domain": {
+    "apex": "jt6wu8ghb.cn",
+    "host": "b.jt6wu8ghb.cn",
+    "kind": "subdomain",
+    "candidate_roots_ref": "subdomain_roots:91e741dce7c147d9ce91af6f84daa678dae755807d903b04925261e0a3a8d804"
+  },
+  "friendlinks": [
+    {
+      "host": "jt6wu8ghb.cn",
+      "url": "https://jt6wu8ghb.cn/",
+      "label": "渡口(Dukou)",
+      "apex": "jt6wu8ghb.cn",
+      "kind": null,
+      "identity": "hjvpjsxb/page-bf46441904ef1c7bf5db07f9"
+    },
+    {
+      "host": "00ah6.cn",
+      "url": "https://00ah6.cn/",
+      "label": "SSHUB",
+      "apex": "00ah6.cn",
+      "kind": null,
+      "identity": "erjwrgjj/page-6141714b7a0f264666643c94"
+    },
+    {
+      "host": "01kmph.cn",
+      "url": "https://01kmph.cn/",
+      "label": "WeGo",
+      "apex": "01kmph.cn",
+      "kind": null,
+      "identity": "wbwftxwku/page-680ee6fa2562d6d22ba5a121"
+    }
+  ],
+  "file_hashes": {
+    "index.html": "4caeb1d0569de11b1fd646a1975ae4bb6ee711aa37714277485dcb584e0695bb",
+    "sitemap.xml": "1f44b60d7df2fa464f32fb90e0a775c21f4bae46fcc608235ef0c37c1e6fe58c",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "5dd45c0125814f03b2cd67ec29039ae6802b58840892403bee880f4a017d2d4b",
+    "robots.txt": "0d874a90c8b7e19bbc06f4e8ec64ef81225fe182ea1978abc66cc08382bd58a1",
+    "c2b55dcc2578172087412c4aa2c0f6ce.txt": "183540f72910c914b83ac2d97ebc69cdfed7dd2227b79413efdfa5aadcaee117"
+  },
+  "revision": "6f5d37667f38c3e3f6e113c252ab426b31d0895479bb8f7f2413ad1a7264f9b8"
+}
